@@ -51,3 +51,21 @@ Exit influx.
 `sudo systemctl enable grafana-server`
 
 You should now be able to access grafana dashboard on your http://localhost:3000 with in the vm or ip:3000 outside your vm
+
+#configuring grafana dashboard
+
+https://docs.influxdata.com/influxdb/v1.8/tools/grafana/
+
+Add a dashboard template, I have used a simple linux host template id #1375
+
+#  Setting up telegraf
+
+
+`sudo apt install telegraf'
+
+Change the conf file
+
+`sudo nano /etc/telegraf/telegraf.conf'
+add the configuration changes under influxdb using the format provided in the conf file itself
+
+exit, save and restart telgraf. Check your grafana dashboard and you should see the values popping up.
