@@ -49,3 +49,5 @@ Exit influx.
 `sudo systemctl status grafana-server`
 
 `sudo systemctl enable grafana-server`
+
+You should now be able to access grafana dashboard on your http://localhost:3000 with in the vm or ip:3000 outside your vm
